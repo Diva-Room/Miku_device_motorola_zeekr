@@ -39,9 +39,9 @@ DEVICE_PACKAGE_OVERLAYS += \
 
 PRODUCT_PACKAGES += \
     DeviceApertureResZeekr \
-    FrameworksResZeekr \
-    LineageSystemUIZeekr \
-    SystemUIResZeekr
+    FrameworksResDevice \
+    LineageSystemUIDevice \
+    SystemUIResDevice
 
 # Audio
 PRODUCT_COPY_FILES += \
