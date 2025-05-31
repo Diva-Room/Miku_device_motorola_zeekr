@@ -104,5 +104,19 @@ PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 $(call soong_config_set,qti_vibrator,effect_lib,libqtivibratoreffect.moto_sm8475-richtap)
 $(call soong_config_set_bool,qti_vibrator,use_effect_stream,true)
 
+# VINTF
+DEVICE_MANIFEST_FILE += device/motorola/zeekr/vintf/manifest.xml
+ODM_MANIFEST_SKUS += dnp dn nep ne np n
+ODM_MANIFEST_DNP_FILES := $(LOCAL_PATH)/vintf/manifest_dn.xml
+ODM_MANIFEST_DN_FILES  := $(LOCAL_PATH)/vintf/manifest_dn.xml
+ODM_MANIFEST_NEP_FILES := $(LOCAL_PATH)/vintf/manifest_ne.xml \
+    device/motorola/sm8475-common/vintf/manifest_ss.xml
+ODM_MANIFEST_NE_FILES  := $(LOCAL_PATH)/vintf/manifest_ne.xml \
+    device/motorola/sm8475-common/vintf/manifest_ss.xml
+ODM_MANIFEST_NP_FILES  := $(LOCAL_PATH)/vintf/manifest_n.xml \
+    device/motorola/sm8475-common/vintf/manifest_ss.xml
+ODM_MANIFEST_N_FILES   := $(LOCAL_PATH)/vintf/manifest_n.xml \
+    device/motorola/sm8475-common/vintf/manifest_ss.xml
+
 # Inherit from vendor blobs
 $(call inherit-product, vendor/motorola/zeekr/zeekr-vendor.mk)
